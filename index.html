@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trogir Old Town</title>
+<meta name="claude:search" content="A one-page website for a holiday apartment in the old town of Trogir, Croatia: photos, prices, a walking video, excursion tips and a contact form, in Swedish and English. Looks like a sunny Dalmatian travel site with white stone, Adriatic blue and terracotta, with a drawn cross-section of the two-storey flat.">
+<meta name="description" content="Modern etagelägenhet på 35 m² för fyra personer i ett hus från 1300-talet, mitt i Trogirs gamla stan i Kroatien. 2 vuxna €100/dygn, 3 personer €150/dygn.">
+<meta name="theme-color" content="#0a4c67">
+<meta property="og:title" content="Trogir Old Town – lägenhet i gamla stan">
+<meta property="og:description" content="Modern etagelägenhet för fyra personer i ett hus från 1300-talet, mitt i Trogirs gamla stan.">
+<meta property="og:image" content="https://trogiroldtown.com/img/hero-960.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a4c67'/%3E%3Cpath d='M16 4l5 6H11z' fill='%23d9653b'/%3E%3Cpath d='M12 10h8v18h-8z' fill='%23f4efe6'/%3E%3Cpath d='M14 13h4v5h-4zM14 21h4v4h-4z' fill='%230a4c67'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/marcellus-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-1600.jpg" imagesrcset="img/hero-960.jpg 960w, img/hero-1600.jpg 1600w" imagesizes="100vw" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Trogir Old Town","description":"Modern etagelägenhet på 35 m² för fyra personer i ett hus från 1300-talet i Trogirs gamla stan.","image":"https://trogiroldtown.com/img/hero-960.jpg","url":"https://trogiroldtown.com/","priceRange":"€100–€150","address":{"@type":"PostalAddress","addressLocality":"Trogir","addressCountry":"HR"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Diskmaskin","value":true},{"@type":"LocationFeatureSpecification","name":"Tvättmaskin","value":true},{"@type":"LocationFeatureSpecification","name":"Luftkonditionering","value":true},{"@type":"LocationFeatureSpecification","name":"Wifi","value":true}]}
+</script>
+<style>
+/* VOICE  occasion: a calm, sunny holiday-rental site for one family's apartment
+   IDEA   a Dalmatian stone house in Trogir: white Brač limestone, Adriatic blue, terracotta roof tiles
+   PICTURE full-bleed photo of the cathedral tower; a drawn cross-section of the two-storey flat
+   COLOUR white ground, Adriatic blue #0a4c67 in full-width bands, terracotta #c14d29 for actions only
+   TYPE   Marcellus (carved Roman-style capitals, like the town's stone inscriptions) + Figtree
+   LAYOUT laptop: photo hero with title bottom-left, then two-column sections and photo grids; phone: one column, photo first */
+@font-face{font-family:Marcellus;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/marcellus-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Marcellus;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/marcellus-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Figtree;font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/figtree-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Figtree;font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/figtree-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2C60-2C7F,U+A720-A7FF}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a161d);--ink:light-dark(#122630,#e6eef1);--muted:light-dark(#4a5e68,#a3b6bf);--line:light-dark(#dde4e7,#1d3240);--sea:light-dark(#0a4c67,#0d3346);--deep:light-dark(#073a50,#071c26);--seaink:light-dark(#0a4c67,#86d3e8);--terra:#c14d29;--terra2:#a53e1e;--field:light-dark(#ffffff,#0a1f2a);--fieldink:light-dark(#122630,#e6eef1);--skyA:light-dark(#d6eef6,#14394b);--skyB:light-dark(#f6fbfd,#0b1d27)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,.brand,.num,.price b{font-family:Marcellus,Georgia,"Times New Roman",serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(36px,4.4vw,52px);color:var(--seaink)}
+p{margin:0}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(56px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lede{font-size:19px;color:var(--muted);max-width:60ch;margin-top:16px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 Figtree,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .2s}
+.btn.p{background:var(--terra);color:#fff}
+.btn.p:hover{background:var(--terra2)}
+.btn.g{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.85)}
+.btn.g:hover{background:rgba(255,255,255,.14)}
+.btn.o{color:var(--seaink);box-shadow:inset 0 0 0 1.5px currentColor}
+.btn.o:hover{background:color-mix(in srgb,var(--seaink) 8%,transparent)}
+:focus-visible{outline:3px solid #f0936f;outline-offset:3px}
+/* header */
+.top{position:sticky;top:0;z-index:30;background:var(--sea);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:66px;padding-left:max(5vw,16px);padding-right:max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;font-size:23px;text-decoration:none;white-space:nowrap}
+.brand svg{flex:none}
+.nav{display:flex;gap:4px;margin:0 0 0 auto;padding:0;list-style:none}
+.nav a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;white-space:nowrap}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.lang{display:flex;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5);padding:3px}
+.lang button{font:600 14px/1 Figtree,system-ui,sans-serif;color:#fff;background:none;border:0;border-radius:999px;min-width:44px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#0a4c67}
+.top .btn{min-height:42px;padding:0 18px}
+/* hero */
+.hero{position:relative;display:grid;align-items:end;min-height:clamp(540px,calc(100svh - 66px),860px);color:#fff;background:#0a4c67;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 34%;animation:settle 2.2s cubic-bezier(.2,.7,.2,1) both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,26,38,.74),rgba(3,26,38,.38) 42%,rgba(3,26,38,0) 68%),linear-gradient(0deg,rgba(3,26,38,.6),rgba(3,26,38,0) 46%)}
+.hero .in{position:relative;z-index:1;width:100%;max-width:1240px;margin-inline:auto;padding:0 max(5vw,16px) clamp(40px,8vh,88px)}
+.hero h1{font-size:clamp(50px,7.6vw,96px);max-width:10ch;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero p{font-size:clamp(18px,1.7vw,21px);max-width:32ch;margin-top:18px}
+@keyframes settle{from{transform:scale(1.07)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none}html{scroll-behavior:auto}.ph img{transition:none}}
+/* house */
+.house{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,88px);align-items:center}
+.house figure{margin:0}
+.house figure img{width:100%;aspect-ratio:717/886;object-fit:cover;border-radius:8px}
+figcaption{font-size:15px;color:var(--muted);margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:36px;border-top:1px solid var(--line)}
+.facts div{padding:18px 0;border-bottom:1px solid var(--line)}
+.facts div:nth-child(odd){padding-right:16px;border-right:1px solid var(--line)}
+.facts div:nth-child(even){padding-left:24px}
+.num{display:block;font-size:clamp(34px,3.6vw,46px);color:var(--seaink);white-space:nowrap}
+.facts small{font-size:15px;color:var(--muted)}
+/* apartment */
+.apt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(32px,5vw,72px);align-items:start}
+.am{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px;margin:14px 0 0;padding:0;list-style:none}
+.am li{display:flex;align-items:center;gap:12px;font-weight:500}
+.am svg{flex:none;width:40px;height:40px;padding:8px;border-radius:10px;background:color-mix(in srgb,var(--seaink) 10%,transparent);color:var(--seaink)}
+.eq{margin-top:24px;font-weight:600}
+.price{margin-top:32px;background:var(--sea);color:#fff;border-radius:12px;padding:clamp(20px,2.6vw,30px)}
+.price h3{margin:0 0 8px;font-size:17px;font-weight:600;color:#cfe7f0}
+.price dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline}
+.price dt,.price dd{margin:0;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.price dt{font-size:18px}
+.price dd{text-align:right;white-space:nowrap}
+.price b{font-size:clamp(34px,3.4vw,42px)}
+.price dd span{font-size:15px;color:#cfe7f0;margin-left:4px}
+.price .btn{margin-top:20px}
+.plan{margin:0;border-radius:12px;background:linear-gradient(180deg,var(--skyA),var(--skyB));padding:clamp(16px,2.4vw,28px) clamp(12px,2vw,24px) 20px}
+.plan svg{width:100%;height:auto;display:block}
+.legend{list-style:none;margin:14px 4px 0;padding:0;display:grid;gap:10px}
+.legend li{display:flex;align-items:center;gap:12px}
+.legend b{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#0a4c67;color:#fff;font-size:16px}
+.legend strong{margin-right:6px}
+/* photo grids */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:clamp(36px,4.5vw,56px) 0 0}
+.ph{position:relative;display:block;width:100%;aspect-ratio:4/3;padding:0;border:0;border-radius:8px;overflow:hidden;background:var(--line);cursor:zoom-in;color:#fff;font:inherit;text-align:left}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ph:hover img{transform:scale(1.045)}
+.lab{position:absolute;left:0;right:0;bottom:0;padding:36px 14px 12px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.62));font-weight:600;font-size:17px;line-height:1.25}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g3 li:first-child{grid-column:span 2;grid-row:span 2}
+.g3 li:first-child .ph{height:100%}
+.head2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
+.head2 .lede{margin-top:0}
+/* video + contact bands */
+.blue{background:var(--sea);color:#fff}
+.blue h2{color:#fff}
+.vid{position:relative;display:block;aspect-ratio:16/9;max-width:1000px;margin:36px auto 0;border-radius:12px;overflow:hidden;background:#000;text-decoration:none}
+.vid img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:14px;padding:10px 22px 10px 10px;border-radius:999px;background:rgba(3,26,38,.72);color:#fff;font-weight:600;white-space:nowrap}
+.play i{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--terra)}
+.vid:hover .play i{background:var(--terra2)}
+.blue .center{text-align:center}
+.contact{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.contact .lede{color:#cfe7f0}
+form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:28px}
+.f{display:grid;gap:6px;grid-column:span 3}
+.f.s2{grid-column:span 2}
+.f.s6{grid-column:span 6}
+label{font-size:15px;font-weight:600;color:#d7ebf2}
+input,select,textarea{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid transparent;border-radius:10px;background:var(--field);color:var(--fieldink);font:16px/1.4 Figtree,system-ui,sans-serif}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#f0936f;box-shadow:0 0 0 3px rgba(240,147,111,.35)}
+.req{color:#ffb79e}
+.send{grid-column:span 6;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.st{font-weight:600}
+.st.ok{color:#b9f0d2}
+.st.err{color:#ffc2ad}
+.map{position:relative;display:block;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#073a50;color:#fff;text-decoration:none}
+.map img{width:100%;height:100%;object-fit:cover}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map .btn{position:absolute;left:16px;bottom:16px}
+.mapnote{font-size:15px;color:#cfe7f0;margin-top:14px}
+.mapnote a{color:#fff;font-weight:600}
+footer{background:var(--deep);color:#cfe1e8;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between}
+footer .brand{color:#fff;font-size:21px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer nav a{text-decoration:none}
+footer nav a:hover{text-decoration:underline}
+/* lightbox */
+#lb{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(4,14,20,.97);color:#fff;overflow:hidden}
+#lb::backdrop{background:rgba(0,0,0,.6)}
+.strip{display:flex;height:calc(100% - 64px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 100%;height:100%;margin:0;padding:64px 12px 8px;display:grid;place-items:center;scroll-snap-align:center}
+.strip img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}
+.lbbar{height:64px;display:flex;align-items:center;justify-content:center;gap:14px;padding:0 16px;font-size:16px;text-align:center}
+.lbbar span:last-child{color:#9fb6c0;white-space:nowrap}
+.lbb{position:absolute;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;cursor:pointer}
+.lbb:hover{background:rgba(255,255,255,.24)}
+.lbx{top:12px;right:12px}
+.lbp{left:12px;top:50%;transform:translateY(-50%)}
+.lbn{right:12px;top:50%;transform:translateY(-50%)}
+/* narrow */
+@media (max-width:1060px){.top .btn{display:none}}
+@media (max-width:860px){
+ html{scroll-padding-top:116px}
+ .top .wrap{flex-wrap:wrap;gap:0 12px;min-height:0;padding-top:8px}
+ .brand{font-size:21px}
+ .lang{margin-left:auto}
+ .nav{order:3;flex-basis:100%;margin:4px -8px 0;overflow-x:auto;scrollbar-width:none}
+ .nav::-webkit-scrollbar{display:none}
+ .nav a{padding:10px 8px}
+ .hero{min-height:clamp(500px,calc(100svh - 112px),760px)}
+ .house,.apt,.contact,.head2{grid-template-columns:minmax(0,1fr)}
+ .house figure{max-width:520px}
+ .house figure img{aspect-ratio:4/3;object-position:50% 70%}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .g3 li:first-child{grid-row:auto}
+ .g3 li:first-child .ph{aspect-ratio:16/10}
+ .g3 li:last-child{grid-column:span 2}
+ .g3 li:last-child .ph{aspect-ratio:16/10}
+}
+@media (max-width:600px){
+ .hero::after{background:linear-gradient(0deg,rgba(3,26,38,.82),rgba(3,26,38,.35) 55%,rgba(3,26,38,.1))}
+ .am{grid-template-columns:minmax(0,1fr)}
+ form{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .f,.f.s6,.send{grid-column:span 2}
+ .f.s2{grid-column:span 1}
+ .f.s2.g{grid-column:span 2}
+ .lbp,.lbn{top:auto;bottom:6px;transform:none;width:48px;height:48px}
+ .lbbar{padding:0 70px}
+ .lab{font-size:15px;padding:28px 10px 9px}
+ .play{padding:8px;gap:0}
+ .play span{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="Trogir Old Town">
+   <svg width="22" height="30" viewBox="0 0 22 30" aria-hidden="true"><path d="M11 1l6 8H5z" fill="#e0703f"/><path d="M6 9h10v20H6z" fill="#f4efe6"/><path d="M9 12h4v6H9zM9 21h4v5H9z" fill="#0a4c67"/><path d="M3 29h16" stroke="#f4efe6" stroke-width="2"/></svg>
+   Trogir Old Town
+  </a>
+  <ul class="nav">
+   <li><a href="#lagenheten" data-i="nav_apt">Lägenheten</a></li>
+   <li><a href="#trogir">Trogir</a></li>
+   <li><a href="#utflykter" data-i="nav_exc">Utflykter</a></li>
+   <li><a href="#kontakt" data-i="nav_con">Kontakt</a></li>
+  </ul>
+  <div class="lang" role="group" aria-label="Språk / Language">
+   <button type="button" data-l="sv" aria-pressed="true" lang="sv">SV</button>
+   <button type="button" data-l="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+  <a class="btn p" href="#kontakt" data-i="cta">Fråga om datum</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+ <img src="img/hero-1600.jpg" srcset="img/hero-960.jpg 960w, img/hero-1600.jpg 1600w" sizes="100vw" width="1600" height="2133" fetchpriority="high" alt="Katedralens klocktorn i Trogir mot blå himmel" data-en-alt="The cathedral bell tower in Trogir against a blue sky">
+ <div class="in">
+  <h1 id="h1" data-i="hero_h">Välkommen till Trogir</h1>
+  <p data-i="hero_p">Modern etagelägenhet för fyra personer i ett hus från 1300-talet, mitt i gamla stan.</p>
+  <div class="btns">
+   <a class="btn p" href="#lagenheten" data-i="btn_apt">Se lägenheten</a>
+   <a class="btn g" href="#kontakt" data-i="nav_con">Kontakt</a>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="huset" aria-labelledby="h-house">
+ <div class="wrap house">
+  <figure>
+   <img src="img/garden-720.jpg" width="717" height="886" loading="lazy" alt="Gården till huset, en stentrappa med blommor" data-en-alt="The courtyard of the house, a stone stairway with flowers">
+   <figcaption data-i="garden">Gården till huset</figcaption>
+  </figure>
+  <div>
+   <h2 id="h-house" data-i="house_h">Huset</h2>
+   <p class="lede" data-i="house_p">Modern etagelägenhet på 35 m² för fyra personer. Lägenheten ligger i gamla stan i ett hus från 1300-talet.</p>
+   <div class="facts">
+    <div><span class="num" data-i="f1">1300-talet</span><small data-i="f1l">Huset byggdes</small></div>
+    <div><span class="num">35 m²</span><small data-i="f2l">Lägenhetens yta</small></div>
+    <div><span class="num">2</span><small data-i="f3l">Våningar</small></div>
+    <div><span class="num">4</span><small data-i="f4l">Personer</small></div>
+   </div>
+   <div class="btns">
+    <a class="btn p" href="#lagenheten" data-i="nav_apt">Lägenheten</a>
+    <a class="btn o" href="#kontakt" data-i="nav_con">Kontakt</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="lagenheten" aria-labelledby="h-apt" style="padding-top:0">
+ <div class="wrap">
+  <div class="apt">
+   <div>
+    <h2 id="h-apt" data-i="nav_apt">Lägenheten</h2>
+    <p class="lede" data-i="apt_p">Modern etagelägenhet på 35 m². På första våningen ligger det kombinerade vardagsrummet och köket och på andra våningen sovrummet och badrummet.</p>
+    <p class="eq" data-i="eq">Lägenheten är utrustad med</p>
+    <ul class="am">
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 7.5h16M7 5.3h.01M9.5 5.3h.01M8 11.5v6M12 11.5v6M16 11.5v6"/></svg><span data-i="am1">Diskmaskin</span></li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 7.5h16M7 5.3h.01"/><circle cx="12" cy="14" r="4.2"/><path d="M9.6 14.6c1-.9 1.8.9 2.8 0s1.8.9 2.8 0"/></svg><span data-i="am2">Tvättmaskin</span></li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="8.5" rx="2"/><path d="M5.5 9.5h13M7.5 15.5c0 2-1.5 2.8-1.5 4.5M12 15.5v4.5M16.5 15.5c0 2 1.5 2.8 1.5 4.5"/></svg><span data-i="am3">Luftkonditionering</span></li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19.3" r=".9" fill="currentColor"/></svg><span>Wifi</span></li>
+    </ul>
+    <div class="price">
+     <h3 data-i="pr_h">Hyr lägenheten för</h3>
+     <dl>
+      <dt data-i="pr2">2 vuxna</dt><dd><b>€100</b><span data-i="per">/dygn</span></dd>
+      <dt data-i="pr3">3 personer</dt><dd><b>€150</b><span data-i="per">/dygn</span></dd>
+     </dl>
+     <a class="btn p" href="#kontakt" data-i="pr_btn">Fråga om lediga datum</a>
+    </div>
+   </div>
+   <figure class="plan">
+    <svg viewBox="0 0 560 424" role="img" aria-labelledby="planT">
+     <title id="planT" data-i="plan_t">Genomskärning av lägenheten: vardagsrum och kök på våning 1, sovrum och badrum på våning 2.</title>
+     <defs>
+      <pattern id="ash" width="48" height="24" patternUnits="userSpaceOnUse"><rect width="48" height="24" fill="#ebe4d6"/><path d="M0 .6H48M0 12.6H48M24 0V12M0 12V24M48 12V24" stroke="#d2c8b4" stroke-width="1.2"/></pattern>
+      <pattern id="tile" width="18" height="12" patternUnits="userSpaceOnUse"><rect width="18" height="12" fill="#c75a33"/><path d="M0 11H18" stroke="#9e4120" stroke-width="2"/><path d="M9 0V10" stroke="#dc7a54"/></pattern>
+      <pattern id="bs" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#e0a283"/><path d="M0 .5H10M.5 0V10" stroke="#f0c8b2"/></pattern>
+     </defs>
+     <ellipse cx="280" cy="414" rx="262" ry="8" fill="#06202c" opacity=".14"/>
+     <rect x="56" y="116" width="448" height="296" fill="url(#ash)" stroke="#c2b69f" stroke-width="1.5"/>
+     <path d="M34 122 280 32 526 122Z" fill="url(#tile)"/>
+     <path d="M34 122 280 32" stroke="#ea9670" stroke-width="3" stroke-linecap="round"/>
+     <path d="M280 32 526 122" stroke="#8f391b" stroke-width="3" stroke-linecap="round"/>
+     <rect x="56" y="122" width="448" height="7" fill="#06202c" opacity=".16"/>
+     <rect x="80" y="138" width="400" height="254" fill="#fbf8f2"/>
+     <rect x="80" y="138" width="400" height="9" fill="#06202c" opacity=".06"/>
+     <!-- floor 2: bedroom + bathroom -->
+     <path d="M178 212v-32a18 18 0 0 1 36 0v32z" fill="#bfe4f0" stroke="#d6cdbd" stroke-width="4"/>
+     <path d="M196 163v49M178 192h36" stroke="#d6cdbd" stroke-width="3"/>
+     <rect x="92" y="206" width="9" height="56" rx="2" fill="#b98a55"/>
+     <rect x="100" y="246" width="128" height="12" fill="#b98a55"/>
+     <rect x="100" y="232" width="128" height="16" rx="4" fill="#fff" stroke="#d9dde0"/>
+     <path d="M134 229h94v19h-94z" fill="#8e9cc4"/>
+     <path d="M134 229h94v5h-94z" fill="#aab6d8"/>
+     <ellipse cx="117" cy="230" rx="14" ry="6" fill="#fff" stroke="#d9dde0"/>
+     <rect x="234" y="238" width="24" height="24" rx="2" fill="#c99a62"/>
+     <path d="M234 250h24" stroke="#a87b45"/>
+     <path d="M240 237h12l-2.5-11h-7z" fill="#f3d38a"/>
+     <rect x="80" y="262" width="188" height="12" fill="#a87b45"/>
+     <rect x="332" y="262" width="148" height="12" fill="#a87b45"/>
+     <path d="M268 262v-28h64v28" fill="none" stroke="#8a6338" stroke-width="3"/>
+     <path d="M281 262v-28M294 262v-28M307 262v-28M320 262v-28" stroke="#8a6338" stroke-width="1.5"/>
+     <rect x="346" y="138" width="7" height="124" fill="#e2dac9"/>
+     <rect x="366" y="172" width="30" height="34" rx="3" fill="#cfe9f2" stroke="#b9c3c8"/>
+     <rect x="362" y="222" width="38" height="40" rx="2" fill="#fff" stroke="#cfd4d6"/>
+     <rect x="358" y="216" width="46" height="8" rx="3" fill="#fff" stroke="#cfd4d6"/>
+     <path d="M381 216v-6h6" stroke="#9aa3a8" stroke-width="2.5" fill="none"/>
+     <rect x="414" y="254" width="62" height="8" fill="#fff" stroke="#cfd4d6"/>
+     <path d="M470 254V160h-12" stroke="#9aa3a8" stroke-width="3" fill="none"/>
+     <path d="M446 160h14l-3 7h-8z" fill="#8e979c"/>
+     <path d="M449 175l-2 8M454 177l-1 9M459 175l1 8" stroke="#6fbcd5" stroke-width="2" stroke-linecap="round"/>
+     <path d="M412 168h62" stroke="#9aa3a8" stroke-width="2"/>
+     <path d="M412 168h20c-4 12 4 22 0 34s4 22 0 34v12h-20z" fill="#eef3f5" stroke="#cfd8dc"/>
+     <circle cx="122" cy="170" r="22" fill="#0a4c67"/>
+     <text x="122" y="179" text-anchor="middle" font-size="26" font-weight="700" fill="#fff" font-family="Figtree,system-ui,sans-serif">2</text>
+     <!-- floor 1: living room + kitchen -->
+     <rect x="80" y="386" width="400" height="6" fill="#e3d6c0"/>
+     <rect x="152" y="296" width="42" height="28" fill="#5d7f96" stroke="#3b4a52" stroke-width="2.5"/>
+     <path d="M154 318l10-9 8 6 9-10 11 13z" fill="#a9c7d6"/>
+     <rect x="98" y="336" width="104" height="30" rx="8" fill="#9a7656"/>
+     <rect x="98" y="358" width="104" height="22" rx="5" fill="#86654a"/>
+     <rect x="92" y="346" width="14" height="38" rx="5" fill="#7d5d44"/>
+     <rect x="194" y="346" width="14" height="38" rx="5" fill="#7d5d44"/>
+     <rect x="114" y="340" width="20" height="20" rx="3" fill="#5f4436" transform="rotate(-8 124 350)"/>
+     <rect x="142" y="340" width="20" height="20" rx="3" fill="#6d4f3d" transform="rotate(6 152 350)"/>
+     <path d="M214 386V370.5H228.75V355H243.5V339.5H258.25V324H273V308.5H287.75V293H302.5V277.5H317.25V262H332V386Z" fill="#dcab6d" stroke="#a87b45" stroke-width="1.5" stroke-linejoin="round"/>
+     <path d="M216 340L326 226M216 340v30M326 226v36" stroke="#8a6338" stroke-width="3" stroke-linecap="round"/>
+     <rect x="420" y="286" width="54" height="30" rx="2" fill="#fff" stroke="#cfd4d6"/>
+     <path d="M447 288v26" stroke="#cfd4d6"/>
+     <rect x="385" y="280" width="15" height="18" fill="#a9b1b5"/>
+     <path d="M370 312h46l-7-14h-32z" fill="#9aa3a8"/>
+     <rect x="350" y="316" width="124" height="28" fill="url(#bs)"/>
+     <rect x="346" y="344" width="132" height="7" rx="1.5" fill="#8f989d"/>
+     <rect x="350" y="351" width="124" height="35" fill="#fff" stroke="#cfd4d6"/>
+     <path d="M381 351v35M412 351v35M443 351v35M350 365h124" stroke="#cfd4d6"/>
+     <path d="M432 344v-10a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v10z" fill="#3a4a52"/>
+     <circle cx="122" cy="300" r="22" fill="#0a4c67"/>
+     <text x="122" y="309" text-anchor="middle" font-size="26" font-weight="700" fill="#fff" font-family="Figtree,system-ui,sans-serif">1</text>
+    </svg>
+    <ol class="legend">
+     <li><b>2</b><span><strong data-i="pl2">Våning 2</strong> <span data-i="pl2t">sovrum och badrum</span></span></li>
+     <li><b>1</b><span><strong data-i="pl1">Våning 1</strong> <span data-i="pl1t">vardagsrum och kök</span></span></li>
+    </ol>
+   </figure>
+  </div>
+
+  <ul class="gal" data-gal>
+   <li><button class="ph" type="button" data-full="img/entre-1280.jpg"><img src="img/entre-640.jpg" width="640" height="480" loading="lazy" alt="Uteplatsen vid entrén" data-en-alt="The terrace by the entrance"></button></li>
+   <li><button class="ph" type="button" data-full="img/vardagsrum-1280.jpg"><img src="img/vardagsrum-640.jpg" width="640" height="480" loading="lazy" alt="Vardagsrummet med soffa och matbord" data-en-alt="The living room with sofa and dining table"></button></li>
+   <li><button class="ph" type="button" data-full="img/kok-1280.jpg"><img src="img/kok-640.jpg" width="640" height="480" loading="lazy" alt="Köket" data-en-alt="The kitchen"></button></li>
+   <li><button class="ph" type="button" data-full="img/kok2-1280.jpg"><img src="img/kok2-640.jpg" width="640" height="480" loading="lazy" alt="Köket med diskmaskin" data-en-alt="The kitchen with dishwasher"></button></li>
+   <li><button class="ph" type="button" data-full="img/trappa-1280.jpg"><img src="img/trappa-640.jpg" width="640" height="480" loading="lazy" alt="Trappan upp till andra våningen" data-en-alt="The stairs up to the second floor"></button></li>
+   <li><button class="ph" type="button" data-full="img/trappa2-1280.jpg"><img src="img/trappa2-640.jpg" width="640" height="854" loading="lazy" alt="Trappan" data-en-alt="The staircase"></button></li>
+   <li><button class="ph" type="button" data-full="img/sovrum-1280.jpg"><img src="img/sovrum-640.jpg" width="640" height="480" loading="lazy" alt="Sovrummet" data-en-alt="The bedroom"></button></li>
+   <li><button class="ph" type="button" data-full="img/badrum-1280.jpg"><img src="img/badrum-640.jpg" width="640" height="854" loading="lazy" alt="Badrummet med dusch" data-en-alt="The bathroom with shower"></button></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band blue" id="promenaden" aria-labelledby="h-vid">
+ <div class="wrap center">
+  <h2 id="h-vid" data-i="vid_h">Promenad från katedralen till lägenheten</h2>
+  <a class="vid" id="vid" href="https://www.youtube.com/watch?v=FRuypqvPwpA" target="_blank" rel="noopener">
+   <img src="img/video-1280.jpg" srcset="img/video-640.jpg 640w, img/video-1280.jpg 1280w" sizes="(max-width:1000px) 100vw, 1000px" width="1280" height="720" loading="lazy" alt="Gränd i gamla stan, början av promenaden" data-en-alt="A lane in the old town at the start of the walk">
+   <span class="play"><i><svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path d="M3 2l17 10L3 22z" fill="#fff"/></svg></i><span data-i="vid_play">Spela filmen</span></span>
+  </a>
+ </div>
+</section>
+
+<section class="band" id="trogir" aria-labelledby="h-tro">
+ <div class="wrap">
+  <div class="head2">
+   <h2 id="h-tro">Trogir</h2>
+   <p class="lede" data-i="tro_p">Ön Trogir är ett världskulturarv skyddat av UNESCO.</p>
+  </div>
+  <ul class="gal g3" data-gal>
+   <li><button class="ph" type="button" data-full="img/trogir-havet-1280.jpg"><img src="img/trogir-havet-1280.jpg" srcset="img/trogir-havet-640.jpg 640w, img/trogir-havet-1280.jpg 1200w" sizes="(max-width:860px) 100vw, 66vw" width="1200" height="888" loading="lazy" alt="Trogir sett från havet" data-en-alt="Trogir seen from the sea"></button></li>
+   <li><button class="ph" type="button" data-full="img/trogir-grand-1280.jpg"><img src="img/trogir-grand-640.jpg" width="640" height="480" loading="lazy" alt="En gränd i gamla stan" data-en-alt="A lane in the old town"></button></li>
+   <li><button class="ph" type="button" data-full="img/trogir-rivan-1280.jpg"><img src="img/trogir-rivan-640.jpg" width="640" height="480" loading="lazy" alt="Strandpromenaden Riva" data-en-alt="The Riva waterfront promenade"></button></li>
+   <li><button class="ph" type="button" data-full="img/trogir-flyg-1280.jpg"><img src="img/trogir-flyg-640.jpg" width="640" height="344" loading="lazy" alt="Trogir från ovan" data-en-alt="Trogir from above"></button></li>
+   <li><button class="ph" type="button" data-full="img/trogir-collage-1280.jpg"><img src="img/trogir-collage-640.jpg" width="640" height="640" loading="lazy" alt="Vyer från gamla stan" data-en-alt="Views of the old town"></button></li>
+   <li><button class="ph" type="button" data-full="img/trogir-dans-1280.jpg"><img src="img/trogir-dans-640.jpg" width="640" height="414" loading="lazy" alt="Folkdans i traditionella dräkter" data-en-alt="Folk dancing in traditional costume"></button></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="utflykter" aria-labelledby="h-exc" style="padding-top:0">
+ <div class="wrap">
+  <div class="head2">
+   <h2 id="h-exc" data-i="nav_exc">Utflykter</h2>
+   <p class="lede" data-i="exc_p">Från Trogir kan du lätt nå många intressanta utflyktsmål. Båt till Split tar cirka en timma. Från Split tar du smidigt båtar till en mängd vackra öar. Med bil eller buss når du snabbt närliggande städer.</p>
+  </div>
+  <ul class="gal" data-gal>
+   <li><button class="ph" type="button" data-full="img/krka-1280.jpg"><img src="img/krka-640.jpg" width="640" height="480" loading="lazy" alt="Nationalparken Krka" data-en-alt="Krka National Park"><span class="lab" data-i="x1">Nationalparken Krka</span></button></li>
+   <li><button class="ph" type="button" data-full="img/split-1280.jpg"><img src="img/split-640.jpg" width="640" height="480" loading="lazy" alt="Split"><span class="lab">Split</span></button></li>
+   <li><button class="ph" type="button" data-full="img/hvar-1280.jpg"><img src="img/hvar-640.jpg" width="640" height="900" loading="lazy" alt="Hvar"><span class="lab">Hvar</span></button></li>
+   <li><button class="ph" type="button" data-full="img/primosten-1280.jpg"><img src="img/primosten-640.jpg" width="640" height="480" loading="lazy" alt="Primošten"><span class="lab">Primošten</span></button></li>
+   <li><button class="ph" type="button" data-full="img/salona-1280.jpg"><img src="img/salona-640.jpg" width="640" height="480" loading="lazy" alt="Romerska lämningar i Salona" data-en-alt="Roman ruins at Salona"><span class="lab" data-i="x5">Romerska lämningar i Salona</span></button></li>
+   <li><button class="ph" type="button" data-full="img/zadar-1280.jpg"><img src="img/zadar-640.jpg" width="640" height="480" loading="lazy" alt="Zadar"><span class="lab">Zadar</span></button></li>
+   <li><button class="ph" type="button" data-full="img/sibenik-1280.jpg"><img src="img/sibenik-640.jpg" width="640" height="480" loading="lazy" alt="Šibenik"><span class="lab">Šibenik</span></button></li>
+   <li><button class="ph" type="button" data-full="img/solta-1280.jpg"><img src="img/solta-640.jpg" width="640" height="480" loading="lazy" alt="Ön Šolta" data-en-alt="The island of Šolta"><span class="lab" data-i="x8">Ön Šolta</span></button></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band blue" id="kontakt" aria-labelledby="h-con">
+ <div class="wrap contact">
+  <div>
+   <h2 id="h-con" data-i="nav_con">Kontakt</h2>
+   <p class="lede" data-i="con_p">Skriv till oss om lediga datum eller frågor om lägenheten.</p>
+   <form id="form" novalidate>
+    <div class="f"><label for="f-name" data-i="l_name">Namn</label><input id="f-name" name="name" autocomplete="name"></div>
+    <div class="f"><label for="f-email"><span data-i="l_email">E-post</span> <span class="req" aria-hidden="true">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+    <div class="f s2"><label for="f-in" data-i="l_in">Ankomst</label><input id="f-in" name="arrival" type="date"></div>
+    <div class="f s2"><label for="f-out" data-i="l_out">Avresa</label><input id="f-out" name="departure" type="date"></div>
+    <div class="f s2 g"><label for="f-guests" data-i="l_guests">Antal gäster</label><select id="f-guests" name="guests"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+    <div class="f s6"><label for="f-msg" data-i="l_msg">Meddelande</label><textarea id="f-msg" name="message"></textarea></div>
+    <div class="send"><button class="btn p" type="submit" data-i="l_send">Skicka</button><span class="st" id="st" role="status" aria-live="polite"></span></div>
+   </form>
+  </div>
+  <div>
+   <a class="map" id="map" href="https://www.google.com/maps/search/?api=1&amp;query=Trogir%20Cathedral" target="_blank" rel="noopener">
+    <img src="img/trogir-flyg-1280.jpg" srcset="img/trogir-flyg-640.jpg 640w, img/trogir-flyg-1280.jpg 1079w" sizes="(max-width:860px) 100vw, 45vw" width="1079" height="582" loading="lazy" alt="Flygbild över Trogirs gamla stan" data-en-alt="Aerial view of Trogir old town">
+    <span class="btn p"><svg width="16" height="20" viewBox="0 0 44 56" aria-hidden="true"><path d="M22 2C11 2 3 10 3 21c0 14 19 33 19 33s19-19 19-33C41 10 33 2 22 2z" fill="#fff"/><circle cx="22" cy="21" r="7" fill="#c14d29"/></svg><span data-i="map_btn">Visa karta</span></span>
+   </a>
+   <p class="mapnote"><span data-i="map_note">Kartan visar katedralen i gamla stan. Filmen ovan visar promenaden därifrån till lägenheten.</span> <a href="https://www.google.com/maps/search/?api=1&amp;query=Trogir%20Cathedral" target="_blank" rel="noopener" data-i="gmaps">Öppna i Google Maps</a></p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:36px">
+ <div class="wrap">
+  <a class="brand" href="#top">Trogir Old Town</a>
+  <nav aria-label="Sidfot">
+   <a href="#lagenheten" data-i="nav_apt">Lägenheten</a><a href="#trogir">Trogir</a><a href="#utflykter" data-i="nav_exc">Utflykter</a><a href="#kontakt" data-i="nav_con">Kontakt</a>
+  </nav>
+  <span data-i="addr">Gamla stan, Trogir, Kroatien</span>
+ </div>
+</footer>
+
+<dialog id="lb" aria-label="Bildvisare">
+ <div class="strip" id="strip"></div>
+ <p class="lbbar"><span id="lbcap"></span><span id="lbnum"></span></p>
+ <button class="lbb lbx" id="lbx" type="button" aria-label="Stäng"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+ <button class="lbb lbp" id="lbp" type="button" aria-label="Föregående bild"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M13 3l-7 7 7 7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+ <button class="lbb lbn" id="lbn" type="button" aria-label="Nästa bild"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</dialog>
+
+<script>
+{
+/* Kontaktformuläret: skapa en gratis nyckel på web3forms.com med pappas e-post och klistra in den här. */
+const FORM_KEY = '';
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+let framed = true;
+try { framed = window.self !== window.top; } catch (e) {}
+
+const EN = {
+  nav_apt: 'The apartment', nav_exc: 'Excursions', nav_con: 'Contact', cta: 'Ask about dates',
+  hero_h: 'Welcome to Trogir',
+  hero_p: 'A modern two-storey apartment for four people in a 14th-century house, right in the old town.',
+  btn_apt: 'See the apartment', garden: 'The courtyard of the house', house_h: 'The house',
+  house_p: 'A modern two-storey apartment of 35 m² for four people. The apartment is in the old town, in a house from the 14th century.',
+  f1: '1300s', f1l: 'When the house was built', f2l: 'Size of the apartment', f3l: 'Floors', f4l: 'Guests',
+  apt_p: 'A modern two-storey apartment of 35 m². The ground floor has the combined living room and kitchen, and the upper floor the bedroom and bathroom.',
+  eq: 'The apartment comes with', am1: 'Dishwasher', am2: 'Washing machine', am3: 'Air conditioning',
+  pr_h: 'Rent the apartment for', pr2: '2 adults', pr3: '3 people', per: '/night', pr_btn: 'Ask about available dates',
+  plan_t: 'Cross-section of the apartment: living room and kitchen on floor 1, bedroom and bathroom on floor 2.',
+  pl2: 'Floor 2', pl2t: 'bedroom and bathroom', pl1: 'Floor 1', pl1t: 'living room and kitchen',
+  vid_h: 'The walk from the cathedral to the apartment', vid_play: 'Play the video',
+  tro_p: 'The island of Trogir is a World Heritage Site protected by UNESCO.',
+  exc_p: 'From Trogir you can easily reach many interesting places. The boat to Split takes about an hour, and from Split there are convenient boats to lots of beautiful islands. By car or bus you quickly reach nearby towns.',
+  x1: 'Krka National Park', x5: 'Roman ruins at Salona', x8: 'The island of Šolta',
+  con_p: 'Write to us about available dates or any questions about the apartment.',
+  l_name: 'Name', l_email: 'Email', l_in: 'Arrival', l_out: 'Departure', l_guests: 'Guests', l_msg: 'Message', l_send: 'Send',
+  map_btn: 'Show map', map_note: 'The map shows the cathedral in the old town. The video above shows the walk from there to the apartment.',
+  gmaps: 'Open in Google Maps', addr: 'Old town, Trogir, Croatia'
+};
+const MSG = {
+  sv: { ok: 'Tack! Ditt meddelande har skickats.', err: 'Det gick inte att skicka just nu. Försök igen om en stund.', mail: 'Fyll i en giltig e-postadress.',
+        demo: 'Förhandsvisning: här skickas inget ännu. När sidan går live kommer meddelandet fram som e-post.',
+        close: 'Stäng', prev: 'Föregående bild', next: 'Nästa bild', viewer: 'Bildvisare', vtitle: 'Promenad från katedralen till lägenheten', mtitle: 'Karta över Trogirs gamla stan' },
+  en: { ok: 'Thank you! Your message has been sent.', err: 'The message could not be sent right now. Please try again shortly.', mail: 'Please enter a valid email address.',
+        demo: 'Preview: nothing is sent yet. When the site goes live, messages arrive by email.',
+        close: 'Close', prev: 'Previous photo', next: 'Next photo', viewer: 'Photo viewer', vtitle: 'The walk from the cathedral to the apartment', mtitle: 'Map of Trogir old town' }
+};
+const SV = {};
+let lang = 'sv';
+
+function setLang(l) {
+  lang = l;
+  document.documentElement.lang = l;
+  $$('[data-i]').forEach(el => {
+    const k = el.dataset.i;
+    if (!(k in SV)) SV[k] = el.innerHTML;
+    const v = l === 'en' ? EN[k] : SV[k];
+    if (v != null) el.innerHTML = v;
+  });
+  $$('img[data-en-alt]').forEach(im => {
+    if (!im.dataset.svAlt) im.dataset.svAlt = im.alt;
+    im.alt = l === 'en' ? im.dataset.enAlt : im.dataset.svAlt;
+  });
+  $$('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
+  $('#lbx').setAttribute('aria-label', MSG[l].close);
+  $('#lbp').setAttribute('aria-label', MSG[l].prev);
+  $('#lbn').setAttribute('aria-label', MSG[l].next);
+  $('#lb').setAttribute('aria-label', MSG[l].viewer);
+  $('#st').textContent = '';
+  try { localStorage.setItem('lang', l); } catch (e) {}
+}
+$$('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
+let saved = null;
+try { saved = localStorage.getItem('lang'); } catch (e) {}
+if (saved === 'en') setLang('en');
+
+/* lightbox */
+const lb = $('#lb'), strip = $('#strip'), cap = $('#lbcap'), num = $('#lbnum');
+let items = [], idx = 0;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function upd() {
+  if (!items.length) return;
+  cap.textContent = items[idx].alt;
+  num.textContent = (idx + 1) + ' / ' + items.length;
+}
+function go(i, smooth) {
+  idx = (i + items.length) % items.length;
+  strip.scrollTo({ left: idx * strip.clientWidth, behavior: smooth ? 'smooth' : 'instant' });
+  upd();
+}
+$$('[data-gal]').forEach(g => {
+  const btns = $$('.ph', g);
+  btns.forEach((b, i) => b.addEventListener('click', () => {
+    items = btns.map(x => ({ src: x.dataset.full, alt: $('img', x).alt }));
+    strip.innerHTML = items.map((it, j) => '<figure><img src="' + esc(it.src) + '" alt="' + esc(it.alt) + '"' + (Math.abs(j - i) > 1 ? ' loading="lazy"' : '') + ' decoding="async"></figure>').join('');
+    if (typeof lb.showModal === 'function') lb.showModal(); else lb.setAttribute('open', '');
+    requestAnimationFrame(() => go(i, false));
+  }));
+});
+let st = null;
+strip.addEventListener('scroll', () => {
+  clearTimeout(st);
+  st = setTimeout(() => { const w = strip.clientWidth || 1; idx = Math.round(strip.scrollLeft / w); upd(); }, 60);
+});
+$('#lbp').addEventListener('click', () => go(idx - 1, true));
+$('#lbn').addEventListener('click', () => go(idx + 1, true));
+$('#lbx').addEventListener('click', () => lb.close());
+lb.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx - 1, true); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); go(idx + 1, true); }
+});
+strip.addEventListener('click', e => { if (e.target.tagName === 'FIGURE') lb.close(); });
+lb.addEventListener('close', () => { strip.innerHTML = ''; items = []; });
+window.addEventListener('resize', () => { if (lb.open) go(idx, false); });
+
+/* video and map load only when clicked (faster page, no tracking cookies before that) */
+function embed(a, src, title) {
+  a.addEventListener('click', e => {
+    if (framed) return;
+    e.preventDefault();
+    const box = document.createElement('div');
+    box.className = a.className;
+    const f = document.createElement('iframe');
+    f.src = src;
+    f.title = title();
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    box.appendChild(f);
+    a.replaceWith(box);
+  });
+}
+embed($('#vid'), 'https://www.youtube-nocookie.com/embed/FRuypqvPwpA?autoplay=1&rel=0', () => MSG[lang].vtitle);
+embed($('#map'), 'https://www.openstreetmap.org/export/embed.html?bbox=16.2430%2C43.5135%2C16.2590%2C43.5200&layer=mapnik&marker=43.51683%2C16.25103', () => MSG[lang].mtitle);
+
+/* dates: no past days, departure after arrival */
+const d = new Date();
+const today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const fin = $('#f-in'), fout = $('#f-out');
+fin.min = today; fout.min = today;
+fin.addEventListener('change', () => {
+  fout.min = fin.value || today;
+  if (fout.value && fin.value && fout.value <= fin.value) fout.value = '';
+});
+
+/* contact form */
+const form = $('#form'), out = $('#st');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const em = $('#f-email');
+  if (!em.value.trim() || !em.checkValidity()) { out.className = 'st err'; out.textContent = MSG[lang].mail; em.focus(); return; }
+  if (!FORM_KEY || framed) { out.className = 'st ok'; out.textContent = MSG[lang].demo; return; }
+  const data = Object.fromEntries(new FormData(form));
+  data.access_key = FORM_KEY;
+  data.subject = 'Förfrågan via trogiroldtown.com';
+  data.from_name = 'Trogir Old Town';
+  const btn = $('button[type=submit]', form);
+  btn.disabled = true;
+  fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
+    .then(r => r.json())
+    .then(j => { if (j.success) { form.reset(); out.className = 'st ok'; out.textContent = MSG[lang].ok; } else throw new Error(); })
+    .catch(() => { out.className = 'st err'; out.textContent = MSG[lang].err; })
+    .finally(() => { btn.disabled = false; });
+});
+}
+</script>
+</body>
+</html>
